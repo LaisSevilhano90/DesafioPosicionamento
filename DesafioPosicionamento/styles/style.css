@@ -42,18 +42,21 @@ img{
     background-color: yellow;
 }
 
-.itens-lista{
+.itens-vertical{
     background-color: aqua;
     height: 960px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-bottom: 50px;
 }
 
-.filho2{
-    background-color: yellow;
+.grupo-menor{
     width: 340px;
-
-}
-.filho3{
     background-color: yellow;
-    width: 550px;
 }
 
+.grupo-maior{
+    width: 550px;
+    background-color: yellow;
+}
